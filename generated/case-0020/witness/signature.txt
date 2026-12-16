@@ -1,0 +1,3 @@
+FAIL witness vector test
+  outputs ['perm'] differ from the expected values starting at cycle 244 of the witness run
+  stimulus: witness/witness_stim.hex (one line per cycle)

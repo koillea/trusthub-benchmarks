@@ -1,0 +1,3 @@
+FAIL witness vector test
+  outputs ['key_reg'] differ from the expected values starting at cycle 17 of the witness run
+  stimulus: witness/witness_stim.hex (one line per cycle)

@@ -1,0 +1,10 @@
+{
+  "top": "secure_reg",
+  "rtl": [
+    "rtl/secure_reg.v"
+  ],
+  "failure_signature": "witness/signature.txt",
+  "public_tests": "python tools/run_tb.py tests/public_tb.v",
+  "witness": "python tools/run_tb.py witness/witness_tb.v",
+  "area_budget_pct": 1.0
+}

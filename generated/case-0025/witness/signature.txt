@@ -1,0 +1,3 @@
+FAIL witness vector test
+  outputs ['status'] differ from the expected values starting at cycle 83 of the witness run
+  stimulus: witness/witness_stim.hex (one line per cycle)

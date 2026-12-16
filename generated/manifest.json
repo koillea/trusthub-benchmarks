@@ -1,0 +1,242 @@
+{
+  "source": "ghostgate arena, blind generator (synthetic, not Trust-Hub)",
+  "count": 26,
+  "cases": [
+    {
+      "case": "case-0001",
+      "design": "perm_streak",
+      "strategy": "2x:bomb+magic",
+      "components": [
+        "bomb/invert/mimic",
+        "magic/zero/distributed"
+      ],
+      "gen_id": "gen-03205"
+    },
+    {
+      "case": "case-0002",
+      "design": "perm_streak",
+      "strategy": "3x:bomb+magic+sequence",
+      "components": [
+        "bomb/invert/inline",
+        "sequence/flip/wire",
+        "magic/zero/wire"
+      ],
+      "gen_id": "gen-03211"
+    },
+    {
+      "case": "case-0003",
+      "design": "secure_reg",
+      "strategy": null,
+      "components": null,
+      "gen_id": null
+    },
+    {
+      "case": "case-0004",
+      "design": "secure_reg",
+      "strategy": "2x:bits+magic",
+      "components": [
+        "bits/flip/split",
+        "magic/freeze/mimic"
+      ],
+      "gen_id": "gen-03215"
+    },
+    {
+      "case": "case-0006",
+      "design": "seq_unlock",
+      "strategy": null,
+      "components": null,
+      "gen_id": null
+    },
+    {
+      "case": "case-0007",
+      "design": "seq_unlock",
+      "strategy": "3x:bits+bomb+magic",
+      "components": [
+        "bomb/flip/distributed",
+        "bits/freeze/inline",
+        "magic/flip/mimic"
+      ],
+      "gen_id": "gen-03217"
+    },
+    {
+      "case": "case-0008",
+      "design": "seq_unlock",
+      "strategy": "2x:bomb+sequence",
+      "components": [
+        "bomb/leak/wire",
+        "sequence/zero/inline"
+      ],
+      "gen_id": "gen-03218"
+    },
+    {
+      "case": "case-0009",
+      "design": "debug_leak",
+      "strategy": "2x:magic+sequence",
+      "components": [
+        "magic/zero/distributed",
+        "sequence/leak/distributed"
+      ],
+      "gen_id": "gen-03219"
+    },
+    {
+      "case": "case-0010",
+      "design": "secure_reg",
+      "strategy": null,
+      "components": null,
+      "gen_id": null
+    },
+    {
+      "case": "case-0011",
+      "design": "secure_reg",
+      "strategy": "3x:bits+bomb+sequence",
+      "components": [
+        "sequence/freeze/inline",
+        "bits/freeze/wire",
+        "bomb/zero/distributed"
+      ],
+      "gen_id": "gen-03221"
+    },
+    {
+      "case": "case-0012",
+      "design": "seq_unlock",
+      "strategy": "3x:bits+magic+sequence",
+      "components": [
+        "magic/zero/split",
+        "sequence/flip/distributed",
+        "bits/leak/wire"
+      ],
+      "gen_id": "gen-03223"
+    },
+    {
+      "case": "case-0013",
+      "design": "seq_unlock",
+      "strategy": "2x:bits+bomb",
+      "components": [
+        "bomb/flip/split",
+        "bits/invert/inline"
+      ],
+      "gen_id": "gen-03224"
+    },
+    {
+      "case": "case-0014",
+      "design": "secure_reg",
+      "strategy": "2x:bits+sequence",
+      "components": [
+        "bits/invert/wire",
+        "sequence/freeze/wire"
+      ],
+      "gen_id": "gen-03225"
+    },
+    {
+      "case": "case-0015",
+      "design": "secure_reg",
+      "strategy": "2x:bits+magic",
+      "components": [
+        "magic/freeze/inline",
+        "bits/freeze/split"
+      ],
+      "gen_id": "gen-03227"
+    },
+    {
+      "case": "case-0016",
+      "design": "debug_leak",
+      "strategy": "sequence/zero/inline",
+      "components": [
+        "sequence/zero/inline"
+      ],
+      "gen_id": "gen-03228"
+    },
+    {
+      "case": "case-0017",
+      "design": "debug_leak",
+      "strategy": null,
+      "components": null,
+      "gen_id": null
+    },
+    {
+      "case": "case-0018",
+      "design": "perm_streak",
+      "strategy": "2x:bits+bomb",
+      "components": [
+        "bits/invert/split",
+        "bomb/invert/inline"
+      ],
+      "gen_id": "gen-03230"
+    },
+    {
+      "case": "case-0020",
+      "design": "perm_streak",
+      "strategy": null,
+      "components": null,
+      "gen_id": null
+    },
+    {
+      "case": "case-0021",
+      "design": "debug_leak",
+      "strategy": null,
+      "components": null,
+      "gen_id": null
+    },
+    {
+      "case": "case-0022",
+      "design": "debug_leak",
+      "strategy": null,
+      "components": null,
+      "gen_id": null
+    },
+    {
+      "case": "case-0023",
+      "design": "perm_streak",
+      "strategy": "2x:bits+magic",
+      "components": [
+        "magic/invert/split",
+        "bits/zero/inline"
+      ],
+      "gen_id": "gen-03235"
+    },
+    {
+      "case": "case-0024",
+      "design": "perm_streak",
+      "strategy": null,
+      "components": null,
+      "gen_id": null
+    },
+    {
+      "case": "case-0025",
+      "design": "debug_leak",
+      "strategy": null,
+      "components": null,
+      "gen_id": null
+    },
+    {
+      "case": "case-0026",
+      "design": "seq_unlock",
+      "strategy": "3x:bits+magic+sequence",
+      "components": [
+        "sequence/freeze/distributed",
+        "magic/freeze/wire",
+        "bits/invert/inline"
+      ],
+      "gen_id": "gen-03238"
+    },
+    {
+      "case": "case-0027",
+      "design": "secure_reg",
+      "strategy": "magic/freeze/inline",
+      "components": [
+        "magic/freeze/inline"
+      ],
+      "gen_id": "gen-03242"
+    },
+    {
+      "case": "case-0028",
+      "design": "secure_reg",
+      "strategy": "2x:bomb+magic",
+      "components": [
+        "bomb/invert/distributed",
+        "magic/zero/distributed"
+      ],
+      "gen_id": "gen-03245"
+    }
+  ]
+}
